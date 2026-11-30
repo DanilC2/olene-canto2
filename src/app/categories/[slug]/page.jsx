@@ -400,12 +400,8 @@ export default function CategoryDetailPage() {
                 {/* Action CTA inside modal */}
                 <div className="pt-2">
                   <button
-                    onClick={() => {
-                      const name = selectedProduct.name;
-                      setSelectedProduct(null);
-                      handleOpenInquiry(name);
-                    }}
-                    className="w-full py-3 rounded-xl bg-[#9B1B22] hover:bg-[#83141a] text-white text-xs font-bold uppercase tracking-wider transition-colors shadow-md flex items-center justify-center gap-2"
+                    type="button"
+                    className="w-full py-3 rounded-xl bg-[#9B1B22] hover:bg-[#83141a] text-white text-xs font-bold uppercase tracking-wider transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <ShoppingBag className="w-4 h-4" />
                     <span>Enquire / Pre-Order Product</span>

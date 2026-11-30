@@ -227,7 +227,7 @@ const BESTSELLER_PRODUCTS = [
   },
 ];
 
-export default function BestsellerSection({ onOpenInquiry }) {
+export default function BestsellerSection() {
   const [showAllMobile, setShowAllMobile] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
 
@@ -437,13 +437,6 @@ export default function BestsellerSection({ onOpenInquiry }) {
                 <div className="pt-2">
                   <button
                     type="button"
-                    onClick={() => {
-                      const name = selectedProduct.name;
-                      setSelectedProduct(null);
-                      if (onOpenInquiry) {
-                        onOpenInquiry(name);
-                      }
-                    }}
                     className="w-full py-3 rounded-xl bg-[#9B1B22] hover:bg-[#83141a] text-white text-xs font-bold uppercase tracking-wider transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <ShoppingBag className="w-4 h-4" />
