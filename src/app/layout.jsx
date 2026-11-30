@@ -29,8 +29,6 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Olene Canto",
-  description:
-    "Artisanal slow-fermented breads, 27-layer Normandy butter viennoiserie, and sculptured French pâtisserie. A decade of bakery heritage and craft.",
   keywords: [
     "Olene Canto",
     "Olene Foods",
@@ -48,8 +46,6 @@ export const metadata = {
   },
   openGraph: {
     title: "Olene Canto",
-    description:
-      "Artisanal slow-fermented breads, 27-layer Normandy butter viennoiserie, and sculptured French pâtisserie. A decade of bakery heritage and craft.",
     url: "/",
     siteName: "Olene Canto",
     type: "website",
@@ -59,8 +55,6 @@ export const metadata = {
   twitter: {
     card: "summary",
     title: "Olene Canto",
-    description:
-      "Artisanal slow-fermented breads, 27-layer Normandy butter viennoiserie, and sculptured French pâtisserie. A decade of bakery heritage and craft.",
     images: [DEFAULT_OG_IMAGE.url],
   },
 };

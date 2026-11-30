@@ -1,7 +1,7 @@
 // Site-wide technical SEO settings. All business details below are taken from what the website already shows
 // (footer, contact page, Instagram link); nothing here is new information.
 
-export const SITE_URL = (process.env.SITE_URL || "https://www.olenecanto.com").replace(/\/$/, "");
+export const SITE_URL = (process.env.SITE_URL || "https://www.olenefoods.in").replace(/\/$/, "");
 export const SITE_NAME = "Olene Canto";
 export const DEFAULT_OG_IMAGE = { url: "/logo.jpg", width: 552, height: 561, alt: "Olene Canto Logo" };
 
