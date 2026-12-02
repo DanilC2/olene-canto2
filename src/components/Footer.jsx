@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, Mail, Globe, ArrowRight } from "lucide-react";
+import { MapPin, Mail, ArrowRight } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export default function Footer() {
@@ -107,18 +107,6 @@ export default function Footer() {
                   <p>Kerala, India - 676122</p>
                 </div>
               </div>
-
-              <div className="flex items-center gap-2.5 pt-2">
-                <Globe className="w-4 h-4 text-[#9b722b] shrink-0" />
-                <a
-                  href="https://www.olenecanto.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="tap-target text-zinc-600 hover:text-black transition-colors font-medium"
-                >
-                  www.olenecanto.com
-                </a>
-              </div>
             </div>
           </div>
 
@@ -156,18 +144,9 @@ export default function Footer() {
 
         {/* 3. Bottom Legal / Copyright & Credits Bar */}
         <div className="pt-8 border-t border-zinc-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-zinc-500">
-          {/* Left: Copyright & Website */}
+          {/* Left: Copyright */}
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-6 text-zinc-500">
             <p>© {new Date().getFullYear()} Olene Foods Pvt. Ltd. All rights reserved.</p>
-            <span className="hidden sm:inline text-zinc-300">•</span>
-            <a
-              href="https://www.olenecanto.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="tap-target text-zinc-600 hover:text-black font-medium transition-colors"
-            >
-              www.olenecanto.com
-            </a>
           </div>
 
           {/* Bottom Right End Corner: Developed by Visca Creations */}

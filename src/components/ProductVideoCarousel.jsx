@@ -8,22 +8,10 @@ import { useIntroStarted } from "@/lib/loaderSignal";
 
 const videos = [
   {
-    id: 1,
-    title: "Canto Butter",
-    src: "/videos/canto-butter.mp4",
-    poster: "/posters/canto-butter.jpg",
-  },
-  {
     id: 2,
     title: "Canto Tin",
     src: "/videos/canto-tin.mp4",
     poster: "/posters/canto-tin.jpg",
-  },
-  {
-    id: 4,
-    title: "Orange Sweets",
-    src: "/videos/orange-sweets-orbit.mp4",
-    poster: "/posters/orange-sweets-orbit.jpg",
   },
   {
     id: 5,
@@ -33,15 +21,18 @@ const videos = [
   },
   {
     id: 6,
-    title: "Nutty Buddy",
-    src: "/videos/nutty-buddy-cookies-orbit.mp4",
-    poster: "/posters/nutty-buddy-cookies-orbit.jpg",
+    title: "Product Rotation",
+    src: "/videos/product-rotating-1.mp4",
   },
   {
     id: 7,
-    title: "Milk Bread Package",
-    src: "/videos/milk-bread.mp4",
-    poster: "/posters/milk-bread.jpg",
+    title: "Product Showcase",
+    src: "/videos/product-rotating-2.mp4",
+  },
+  {
+    id: 8,
+    title: "Rotating Product",
+    src: "/videos/product-rotating-3.mp4",
   },
 ];
 
@@ -208,14 +199,6 @@ export default function ProductVideoCarousel() {
                       controls={false}
                       className="h-full w-full object-cover pointer-events-none"
                     />
-                  </div>
-
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
-
-                  <div className="absolute bottom-0 left-0 right-0 px-4 pb-4 pt-8 text-white pointer-events-none">
-                    <span className="text-[0.76rem] font-semibold tracking-[0.14em] uppercase text-white drop-shadow sm:text-[0.84rem]">
-                      {video.title}
-                    </span>
                   </div>
                 </div>
               ))}
